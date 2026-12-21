@@ -1,34 +1,33 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-&#x20; \<!-- VINTAGE SOLAR SYSTEM BANNER -->
+  <!-- VINTAGE SOLAR SYSTEM BANNER -->
+  <img src="./banner.jpg" width="100%" alt="Vintage Solar System"/>
 
-&#x20; \<img src="./banner.jpg" width="100%" alt="Vintage Solar System"/>
+  <br/><br/>
 
-\<br/>\<br/>
+  <h1>Samyak Mahatme</h1>
 
-&#x20; \<h1>Samyak Mahatme\</h1>
+  <h3>AI & Data Science Undergraduate · Full Stack Developer</h3>
 
-&#x20; \<h3>AI & Data Science Undergraduate · Full Stack Developer\</h3>
+  <p>
+    <sub>YCCE, Nagpur · B.Tech · 2028</sub>
+  </p>
 
-&#x20; \<p>
-&#x20;   \<sub>YCCE, Nagpur · B.Tech · Class of 2028\</sub>
-&#x20; \</p>
+  <br/>
 
-&#x20; \<br/>
+  <a href="https://github.com/Samm-05">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/samyak-mahatme">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 
-&#x20; \<a href="[https://github.com/Samm-05](https://github.com/Samm-05)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=flat-square\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \&nbsp;
-&#x20; \<a href="[https://www.linkedin.com/in/samyak-mahatme](https://www.linkedin.com/in/samyak-mahatme)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)"/>
-&#x20; \</a>
+  <br/><br/>
 
-\<br/>\<br/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=1200&color=C49A6C&center=true&vCenter=true&width=550&lines=Software+Engineering+%26+Problem+Solving;Full+Stack+Development;Building+End-to-End+Applications;Exploring+Intelligent+Systems;Always+Learning+Always+Building" alt="Typing SVG"/>
 
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=1200&color=C49A6C&center=true&vCenter=true&width=550&lines=Software+Engineering+%26+Problem+Solving;Full+Stack+Development;Building+End-to-End+Applications;Exploring+Intelligent+Systems;Always+Learning+Always+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=14\&pause=1200\&color=C49A6C\&center=true\&vCenter=true\&width=550\&lines=Software+Engineering+%26+Problem+Solving;Full+Stack+Development;Building+End-to-End+Applications;Exploring+Intelligent+Systems;Always+Learning+Always+Building)" alt="Typing SVG"/>
-
-\</div>
+</div>
 
 ---
 
@@ -51,11 +50,11 @@ I enjoy understanding systems from the ground up — from designing backend arch
 
 ## 02. Philosophy
 
-\<div align="center">
+<div align="center">
 
 ### "Turning curiosity into code, and ideas into systems."
 
-\</div>
+</div>
 
 ---
 
@@ -63,41 +62,46 @@ I enjoy understanding systems from the ground up — from designing backend arch
 
 **Programming Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,javascript,typescript,r](https://skillicons.dev/icons?i=c,cpp,python,java,javascript,typescript,r)"/>   \<img src="[https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQL-003B57?style=flat-square\&logo=sqlite\&logoColor=white)"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,javascript,typescript,r" alt="Programming Languages"/>
+  <img src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQL"/>
+</p>
 
 **AI, Machine Learning & Data Science**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit Learn"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+</p>
 
 **Web Development**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,html,css](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,html,css)"/> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,html,css" alt="Web Development"/>
+</p>
 
 **Databases & Developer Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,docker](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,docker)"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,docker" alt="Databases and Developer Tools"/>
+</p>
 
 ---
 
 ## 04. Featured Project
 
-\<div align="center">
+<div align="center">
 
 ### SkillSwap
 
 **A Full-Stack Skill Sharing & Collaboration Platform**
 
-\</div>
+</div>
 
 A platform designed to connect people through skill sharing and collaborative learning.
 
@@ -141,48 +145,48 @@ current_focus:
 
 ## 07. GitHub Activity
 
-\<div align="center">
+<div align="center">
 
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Samm-05&theme=github-compact&bg_color=0d1117&color=C49A6C&line=C49A6C&point=FFFFFF&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Samm-05\&theme=github-compact\&bg_color=0d1117\&color=C49A6C\&line=C49A6C\&point=FFFFFF\&hide_border=true)" alt="GitHub Contribution Graph"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Samm-05&theme=github-compact&bg_color=0d1117&color=C49A6C&line=C49A6C&point=FFFFFF&hide_border=true" alt="GitHub Contribution Graph"/>
 
-\<br/>\<br/>
+  <br/><br/>
 
-&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=Samm-05&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=C49A6C&icon_color=C49A6C](https://github-readme-stats.vercel.app/api?username=Samm-05\&show_icons=true\&theme=github_dark\&hide_border=true\&bg_color=0d1117\&title_color=C49A6C\&icon_color=C49A6C)" alt="GitHub Stats"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Samm-05&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=C49A6C&icon_color=C49A6C" alt="GitHub Stats"/>
 
-&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Samm-05&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=C49A6C](https://github-readme-stats.vercel.app/api/top-langs/?username=Samm-05\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0d1117\&title_color=C49A6C)" alt="Top Languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samm-05&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=C49A6C" alt="Top Languages"/>
 
-\<br/>\<br/>
+  <br/><br/>
 
-&#x20; \<img width="65%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Samm-05&theme=github-dark-blue&hide_border=true&background=0d1117&ring=C49A6C&fire=C49A6C&currStreakLabel=C49A6C](https://github-readme-streak-stats.herokuapp.com/?user=Samm-05\&theme=github-dark-blue\&hide_border=true\&background=0d1117\&ring=C49A6C\&fire=C49A6C\&currStreakLabel=C49A6C)" alt="GitHub Streak"/>
+  <img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=Samm-05&theme=github-dark-blue&hide_border=true&background=0d1117&ring=C49A6C&fire=C49A6C&currStreakLabel=C49A6C" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## 08. Connect
 
-\<div align="center">
+<div align="center">
 
 **Have an interesting idea or want to collaborate?**
 
 Let's connect and build something meaningful.
 
-\<br/>
+<br/>
 
-\<a href="[https://www.linkedin.com/in/samyak-mahatme](https://www.linkedin.com/in/samyak-mahatme)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Samyak_Mahatme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Samyak_Mahatme-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<a href="https://www.linkedin.com/in/samyak-mahatme">
+  <img src="https://img.shields.io/badge/LinkedIn-Samyak_Mahatme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="[https://github.com/Samm-05](https://github.com/Samm-05)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Samm--05-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Samm--05-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Samm-05">
+  <img src="https://img.shields.io/badge/GitHub-Samm--05-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<sub>KEEP EXPLORING · KEEP BUILDING · KEEP ENGINEERING\</sub>
+<sub>KEEP EXPLORING · KEEP BUILDING · KEEP ENGINEERING</sub>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=80&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0d1117\&height=80\&section=footer)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=80&section=footer" width="100%" alt="Footer"/>
 
-\</div>
+</div>
