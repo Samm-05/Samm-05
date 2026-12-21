@@ -1,144 +1,188 @@
+&#x20;\<div align="center">
 
-<h1 align="center">Hi 👋, I'm Samyak Mahatme</h1>
+&#x20; \<!-- VINTAGE SOLAR SYSTEM BANNER -->
 
-<h3 align="center">AI & ML Intern &nbsp;•&nbsp; Full Stack Developer &nbsp;•&nbsp; Problem Solver</h3>
+&#x20; \<img src="./banner.webp" width="100%" alt="Vintage Solar System"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+ML+Intern;Full+Stack+Web+Developer;Deep+Learning+Enthusiast;Building+Real-World+AI+Projects;Always+Learning+Always+Building" alt="Typing SVG" />
-</p>
+\<br/>\<br/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/samyak-mahatme"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  &nbsp;
-  <a href="mailto:samyak@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Samm-05&style=flat&color=58a6ff" />
-</p>
+&#x20; \<h1>Samyak Mahatme\</h1>
 
----
+&#x20; \<h3>AI & Data Science Undergraduate · Full Stack Developer\</h3>
 
-## 👤 About Me
+&#x20; \<p>
+&#x20;   \<sub>YCCE, Nagpur · B.Tech · Class of 2028\</sub>
+&#x20; \</p>
 
-AI & ML Intern and Full Stack Developer passionate about building intelligent systems that solve real problems. I work at the intersection of machine learning and web development — from training models to shipping complete applications.
+&#x20; \<br/>
 
-- 🎓 Currently interning and sharpening skills in ML & Full Stack
-- 🤖 Interested in Deep Learning, NLP, and AI-powered applications
-- 💻 Building projects that combine ML backends with modern web frontends
+&#x20; \<a href="[https://github.com/Samm-05](https://github.com/Samm-05)">
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=flat-square\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \&nbsp;
+&#x20; \<a href="[https://www.linkedin.com/in/samyak-mahatme](https://www.linkedin.com/in/samyak-mahatme)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
 
----
+\<br/>\<br/>
 
-## 🚀 Projects
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=1200&color=C49A6C&center=true&vCenter=true&width=550&lines=Software+Engineering+%26+Problem+Solving;Full+Stack+Development;Building+End-to-End+Applications;Exploring+Intelligent+Systems;Always+Learning+Always+Building](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=14\&pause=1200\&color=C49A6C\&center=true\&vCenter=true\&width=550\&lines=Software+Engineering+%26+Problem+Solving;Full+Stack+Development;Building+End-to-End+Applications;Exploring+Intelligent+Systems;Always+Learning+Always+Building)" alt="Typing SVG"/>
 
-| Project | Description |
-|--------|-------------|
-| **SkillSwap** | AI-based platform for skill exchange and matching |
-| **AudioAuth** | Deepfake voice detection using audio analysis |
-| **Network Intrusion Detection** | ML model to detect malicious network activity |
-| **Multilabel Text Categorization** | NLP pipeline for classifying text into multiple categories |
-| **Recommendation System** | Collaborative filtering using LightFM |
+\</div>
 
 ---
 
-## 🧠 Currently Learning
+## 01. About Me
 
-- Data Structures & Algorithms
-- Deep Learning & Neural Networks
-- Machine Learning (advanced techniques)
+I'm an AI & Data Science undergraduate at YCCE, Nagpur, interested in building software that solves meaningful real-world problems.
 
----
+My interests lie at the intersection of software engineering, full-stack development, and artificial intelligence.
 
-## ⚙️ Tech Stack
+I enjoy understanding systems from the ground up — from designing backend architectures and developing interactive interfaces to exploring intelligent models and integrating them into practical applications.
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=sqlite&logoColor=white)
-
-**AI & Data**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-**Web**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-**Databases & Tools**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+- 🎓 B.Tech in Artificial Intelligence & Data Science — YCCE, 2028
+- 💻 Software Engineering & Problem Solving
+- 🌐 Full Stack Development
+- 🤖 Artificial Intelligence & Machine Learning
+- 🚀 Building End-to-End Real-World Applications
+- 🔬 Research & Innovation
 
 ---
 
-## 📊 GitHub Stats
+## 02. Philosophy
 
-<div align="center">
-  <table>
-    <tr>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/commits.svg" alt="Commits" /></td>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/prs.svg" alt="Pull Requests" /></td>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/stars.svg" alt="Stars" /></td>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/repos.svg" alt="Repositories" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/merged.svg" alt="Merged PRs" /></td>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/issues.svg" alt="Issues" /></td>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/followers.svg" alt="Followers" /></td>
-      <td><img src="https://commit-craft.wjz-p.workers.dev/api/banner/Samm-05/contributed.svg" alt="Contributed To" /></td>
-    </tr>
-  </table>
-</div>
+\<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samm-05&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" />
-</p>
+### "Turning curiosity into code, and ideas into systems."
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Samm-05&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Samm-05&theme=github-compact&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true" />
-</p>
+\</div>
 
 ---
 
-## 🌱 Career Vision
+## 03. Tech Stack
 
-Building a career at the intersection of AI and full stack development — shipping intelligent products end to end, from data pipelines to user-facing applications. Focused on growing through real projects, open source, and continuous learning.
+**Programming Languages**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,javascript,typescript,r](https://skillicons.dev/icons?i=c,cpp,python,java,javascript,typescript,r)"/>   \<img src="[https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQL-003B57?style=flat-square\&logo=sqlite\&logoColor=white)"/> \</p>
+
+**AI, Machine Learning & Data Science**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=flat-square\&logo=jupyter\&logoColor=white)"/>
+\</p>
+
+**Web Development**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,html,css](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,html,css)"/> \</p>
+
+**Databases & Developer Tools**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,docker](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,docker)"/>
+\</p>
 
 ---
 
-## 📫 Connect With Me
+## 04. Featured Project
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/samyak-mahatme">
-    <img src="https://img.shields.io/badge/LinkedIn-Samyak_Mahatme-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  &nbsp;
-  <a href="mailto:samyakmahatme@email.com">
-    <img src="https://img.shields.io/badge/Email-samyak@email.com-EA4335?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+\<div align="center">
+
+### SkillSwap
+
+**A Full-Stack Skill Sharing & Collaboration Platform**
+
+\</div>
+
+A platform designed to connect people through skill sharing and collaborative learning.
+
+**Technology Stack**
+
+`React` `Node.js` `Express.js` `TypeScript` `MongoDB` `Socket.IO` `Groq AI`
+
+**Key Areas**
+
+- Full-stack application architecture
+- Real-time communication using Socket.IO
+- AI assistant integration
+- Backend APIs and database management
+- Modern frontend development
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=58a6ff&height=60&section=footer" />
-</p>
+## 05. Open Source & Community
+
+**Programs & Contributions**
+
+`ECSoC'26` · `GSSoC'26` · `SWOC'26`
+
+- Exploring open-source ecosystems and collaborative development.
+- Contributing to community-driven repositories.
+- Learning through code reviews and collaborative development workflows.
+
+---
+
+## 06. Current Focus
+
+```yaml
+current_focus:
+  building: User-ready applications
+  backend: FastAPI, database architecture, RAG systems
+  development: Flutter, Next.js, TypeScript
+  exploring: Agentic AI and software engineering
+```
+
+---
+
+## 07. GitHub Activity
+
+\<div align="center">
+
+&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Samm-05&theme=github-compact&bg_color=0d1117&color=C49A6C&line=C49A6C&point=FFFFFF&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Samm-05\&theme=github-compact\&bg_color=0d1117\&color=C49A6C\&line=C49A6C\&point=FFFFFF\&hide_border=true)" alt="GitHub Contribution Graph"/>
+
+\<br/>\<br/>
+
+&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=Samm-05&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=C49A6C&icon_color=C49A6C](https://github-readme-stats.vercel.app/api?username=Samm-05\&show_icons=true\&theme=github_dark\&hide_border=true\&bg_color=0d1117\&title_color=C49A6C\&icon_color=C49A6C)" alt="GitHub Stats"/>
+
+&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Samm-05&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=C49A6C](https://github-readme-stats.vercel.app/api/top-langs/?username=Samm-05\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0d1117\&title_color=C49A6C)" alt="Top Languages"/>
+
+\<br/>\<br/>
+
+&#x20; \<img width="65%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Samm-05&theme=github-dark-blue&hide_border=true&background=0d1117&ring=C49A6C&fire=C49A6C&currStreakLabel=C49A6C](https://github-readme-streak-stats.herokuapp.com/?user=Samm-05\&theme=github-dark-blue\&hide_border=true\&background=0d1117\&ring=C49A6C\&fire=C49A6C\&currStreakLabel=C49A6C)" alt="GitHub Streak"/>
+
+\</div>
+
+---
+
+## 08. Connect
+
+\<div align="center">
+
+**Have an interesting idea or want to collaborate?**
+
+Let's connect and build something meaningful.
+
+\<br/>
+
+\<a href="[https://www.linkedin.com/in/samyak-mahatme](https://www.linkedin.com/in/samyak-mahatme)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Samyak_Mahatme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Samyak_Mahatme-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://github.com/Samm-05](https://github.com/Samm-05)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Samm--05-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Samm--05-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+\<sub>KEEP EXPLORING · KEEP BUILDING · KEEP ENGINEERING\</sub>
+
+\<br/>\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=80&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0d1117\&height=80\&section=footer)" width="100%"/>
+
+\</div>
