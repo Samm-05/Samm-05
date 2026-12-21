@@ -2,7 +2,7 @@
 
 &#x20; \<!-- VINTAGE SOLAR SYSTEM BANNER -->
 
-&#x20; \<img src="./banner.webp" width="100%" alt="Vintage Solar System"/>
+&#x20; \<img src="./banner.jpg" width="100%" alt="Vintage Solar System"/>
 
 \<br/>\<br/>
 
