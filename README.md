@@ -101,8 +101,7 @@ A platform designed to connect people through skill exchange, collaborative lear
 - **ECSoC'26** — Global Rank 149.
 - **GSSoC'26 & SWOC'26** — Open-source participation.
 - **Hackathons** — 20+ participations and 5+ national finalist selections.
-- **AudioAuth** — Finalist, Top 20 among 100+ participants.
-- **Compufest** — 2nd Place, Technical Quiz.
+- **ML Visual Lab** — Special Mention and 4th position across 1200+ participants.
 
 ---
 
